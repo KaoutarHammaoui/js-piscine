@@ -1,38 +1,31 @@
 function dogYears(a,b){
-    const Earthyear=b/31557600;
+    const Earthyear=31557600;
     let orbital;
-    let dogY;
+    var dogY;
 
-    if (a='earth'){
+    if (a==='earth'){
         orbital=1.0;
-    }
-    if(a='mercury'){
+    }else if(a==='mercury'){
         orbital= 0.2408467;
-    }
-    if (a='venus'){
+    } else if (a==='venus'){
         orbital=0.61519726;
-    }
-      if (a='mars'){
+    }  else if (a==='mars'){
         orbital=1.8808158;
-    }
-      if (a='jupiter'){
+    }else if (a==='jupiter'){
         orbital=11.862615;
-    }
-      if (a='saturn'){
+    }else if (a==='saturn'){
         orbital=29.447498 ;
-    }
-      if (a='uranus'){
+    }else if (a==='uranus'){
         orbital=84.016846;
-    }
-      if (a='neptune'){
+    }else if (a==='neptune'){
         orbital=164.79132;
+    }else{
+        orbital=1;
     }
 
-    let PlanetY=Earthyear/orbital;
 
-    dogY=PlanetY*7;
-
-    return dogY;
+    dogY=(b/(Earthyear*orbital))*7;
+    return Math.round(dogY*100)/100;
 }
 
-// console.log(dogYears('earth',1.000000000 ))
+console.log(dogYears('earth',1000000000 ))
