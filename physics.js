@@ -6,13 +6,13 @@ function getAcceleration(o){
     //     return "impossible"
     // }
     if(o.Δv>0 && o.Δt>0){
-        a=Δv/Δt
+        a=o.Δv/o.Δt
         return a
     }else if(o.f>0 && o.m>0){
         a=o.f/o.m;
         return a
     } else if(o.d>0 && o.t>0){
-        a=(2*d) / (t*t)
+        a=(2*o.d) / (o.t*o.t)
         return a
     }else{
         return "impossible"
