@@ -30,7 +30,11 @@ Object.assign(is, {num: function(a){
 }, arr: function(a){
    return Array.isArray(a)
 }, obj: function(a){
-   return typeof a==="object"
+    if(typeof a==="object" || a===null){
+        return true
+    }else{
+        return false
+    }
 }, fun: function(a){
    return typeof a==="function"
 }, truthy: function(a){
