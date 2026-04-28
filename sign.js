@@ -9,7 +9,7 @@ function sign(a){
 }
 
 function sameSign(a,n){
-    if ((a >0 && n >0) ||(a<0 && n<0)) {
+    if ((a >0 && n >0) ||(a<0 && n<0) || (a===0 && n===0)) {
         return true;
     }else{
         return false;
