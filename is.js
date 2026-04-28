@@ -1,4 +1,4 @@
-const is = {num: function(a){
+is = {num: function(a){
   return  typeof a==="number"
 }, nan:function(a){
     if(Number.isNaN(a)){
