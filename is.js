@@ -38,7 +38,7 @@ Object.assign(is, {num: function(a){
 }, fun: function(a){
    return typeof a==="function"
 }, truthy: function(a){
-   return this.falsy(a)
+   return !this.falsy(a)
 }, falsy: function(a){
     let t= typeof a
    return (a===null || t==="undefined" || a===false|| Number.isNaN(a)|| a===0|| a===-0|| a===0n|| a==="")
