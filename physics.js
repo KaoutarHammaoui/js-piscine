@@ -1,14 +1,17 @@
 //f=m*a => a=f/m force=mass*accelartion
 
-function getAcceleration(f,m,dv,dt,t,d){
+function getAcceleration(o){
     let a;
-    if(dv>0 && dt>0){
+    // if (Object.keys(o).length>2){
+    //     return "impossible"
+    // }
+    if(o.dv>0 && o.dt>0){
         a=dv/dt
         return a
-    }else if(f>0 && m>0){
-        a=f/m;
+    }else if(o.f>0 && o.m>0){
+        a=o.f/o.m;
         return a
-    } else if(d>0 && t>0){
+    } else if(o.d>0 && o.t>0){
         a=(2*d) / (t*t)
         return a
     }else{
@@ -17,4 +20,5 @@ function getAcceleration(f,m,dv,dt,t,d){
 
 }
 
-// console.log(getAcceleration(10))
+
+  console.log(getAcceleration({ f: 10, m: 5 }), 2)
