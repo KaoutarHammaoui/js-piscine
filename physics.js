@@ -5,8 +5,8 @@ function getAcceleration(o){
     // if (Object.keys(o).length>2){
     //     return "impossible"
     // }
-    if(o.dv>0 && o.dt>0){
-        a=dv/dt
+    if(o.Δv>0 && o.Δt>0){
+        a=Δv/Δt
         return a
     }else if(o.f>0 && o.m>0){
         a=o.f/o.m;
