@@ -1,4 +1,5 @@
-is = {num: function(a){
+// const is={}
+Object.assign(is, {num: function(a){
   return  typeof a==="number"
 }, nan:function(a){
     if(Number.isNaN(a)){
@@ -39,4 +40,5 @@ is = {num: function(a){
    return (a===null || t==="undefined" || a===false|| Number.isNaN(a)|| a===0|| a===-0|| a===0n|| a==="")
 }
 
-}
+})
+// console.log(is.num(4))
