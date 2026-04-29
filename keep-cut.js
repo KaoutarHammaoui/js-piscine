@@ -21,4 +21,3 @@ function keepFirstLast(s){
     let lst= keepLast(s);
     return fst+lst
 }
-console.log(keepFirstLast('hey girl'))
