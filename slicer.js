@@ -3,13 +3,28 @@ function slice(a,b,c=a.length){
 
     if(typeof a==='string'){
         res="";
+        if(b<0){
+          b=a.length +b 
+        }
+        if (c<0){
+            c=c+a.length
+        }
         for(let i=b;i<c;i++){
         res+=a[i]
         }
     }
+
+
+
     if(a instanceof Array){
         res=[]
         let k=0;
+        if(b<0){
+            b=b+a.length
+        }
+        if(c<0){
+            c=c+a.length
+        }
         for(let i=b;i<c;i++){
            res[k]=a[i]
            k++
@@ -19,4 +34,4 @@ function slice(a,b,c=a.length){
     return res
 }
 
-console.log(slice([0,1,2,3,4,5,6,7,8,9,10],3))
+console.log(slice('abcdef', -2));
