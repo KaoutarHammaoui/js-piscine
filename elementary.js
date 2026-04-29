@@ -1,9 +1,6 @@
 function multiply(a,b){
-        let res=0;
-    let sign=0;
-    if (!(a>0 && b>0) && !(a<0 && b<0)){
-        sign=1
-    }
+    let res=0;
+    let sign=signf(a,b);
     if(a<0 ){
         a=-a;
     }
@@ -21,15 +18,25 @@ function multiply(a,b){
 
 function divide(a,b){
     let res=0;
+    sign=signf(a,b);
+    if(a<0 ){
+        a=-a;
+    }
+    if(b<0){
+        b=-b
+    }
     for(let i=0;i<a;i++){
         let bc=multiply(b,i)
         if(bc===a){
             res=i 
         }else{
             if(bc>=a){
-                return i-1
+                return -(i-1);
             }
         }
+    }
+    if (sign===1){
+        res= -res
     }
     return res
 }
@@ -37,7 +44,15 @@ function divide(a,b){
 function modulo(a,b){
     let c=divide(a,b);
     let r=(multiply(c,b));
-    return r===a?0 :1;
+    return a-r;
 }
 
-console.log(multiply(123,-22))
+function signf(a,b){
+    let sign=0;
+    if (!(a>0 && b>0) && !(a<0 && b<0)){
+        sign=1
+    }
+  
+    return sign
+}
+console.log(divide(123,-22))
