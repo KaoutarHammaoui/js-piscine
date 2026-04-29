@@ -1,6 +1,6 @@
 function round(a){
     
-    let num= Number.parseInt(a);
+    let num= trunc(a);
     let mod= a-num;
     if (mod>0.4 ){
         return num+1
@@ -12,13 +12,13 @@ function round(a){
 }
 
 function ceil(a){
-    let num=Number.parseInt(a)
+    let num=trunc(a)
     let mod= a-num
     return mod>0 ? num+1 : num
 }
 
 function floor(a){
-     let num=Number.parseInt(a)
+     let num=trunc(a)
     let mod= a-num
     if(a>0){
         return num
@@ -27,12 +27,24 @@ function floor(a){
 }
 
 function trunc(a){
-    let num=Number.parseInt(a)
-    return num
+    let nu=0;
+    if(a>0){
+        for(let i=0;i<a;i++){
+            nu=i
+        }
+        return nu
+    }else{
+        for(let i=0;i>a;i--){
+            nu=i
+        }
+        return nu
+    }
+    
 }
 
-// const nums = [3.7, -3.7, 3.1, -3.1]
-// console.log(nums.map(round))
-// console.log(nums.map(floor))
-// console.log(nums.map(trunc))
-//  console.log(nums.map(ceil))
+
+ const nums = [3.7, -3.7, 3.1, -3.1]
+ console.log(nums.map(round))
+  console.log(nums.map(floor))
+ console.log(nums.map(trunc))
+  console.log(nums.map(ceil))
