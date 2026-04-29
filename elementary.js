@@ -18,7 +18,7 @@ function multiply(a,b){
 
 function divide(a,b){
     let res=0;
-    sign=signf(a,b);
+    let sign=signf(a,b);
     if(a<0 ){
         a=-a;
     }
