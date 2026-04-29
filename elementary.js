@@ -1,7 +1,20 @@
 function multiply(a,b){
-    let res=0;
+        let res=0;
+    let sign=0;
+    if (!(a>0 && b>0) && !(a<0 && b<0)){
+        sign=1
+    }
+    if(a<0 ){
+        a=-a;
+    }
+    if(b<0){
+        b=-b
+    }
     for(let i=0;i<b;i++){
         res+=a
+    }
+    if (sign===1){
+        res=-res
     }
     return res
 }
@@ -27,4 +40,4 @@ function modulo(a,b){
     return r===a?0 :1;
 }
 
-console.log(divide(12,3))
+console.log(multiply(123,-22))
