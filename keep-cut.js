@@ -17,7 +17,10 @@ function keepLast(s){
     return s.slice(s.length-2)
 }
 function keepFirstLast(s){
+    if (s.length <4){
+        return s 
+    }
     let fst=keepFirst(s)
     let lst= keepLast(s);
-    return fst+lst
+    return fst+lst;
 }
