@@ -50,7 +50,7 @@ function strToObj(a){
 }
 
 function superTypeOf(a){
-   return a instanceof Map? "Map": a instanceof Set? "Set" : a instanceof Array? "Array" :a ===null? "null" :typeof a 
+   return a instanceof Map? "Map": a instanceof Set? "Set" :typeof a==="object"?"Object":typeof a==='string'?"String":typeof a==='number'? "Number": typeof a==="function"? "Function": a instanceof Array? "Array" :a ===null? "null" :typeof a 
 }
 
 // const str = 'hello'
