@@ -31,7 +31,10 @@ function divide(a,b){
             res=i 
         }else{
             if(bc>=a){
-                return -(i-1);
+                if(sign===1){
+                    return -(i-1);
+                }
+                return i-1
             }
         }
     }
@@ -55,4 +58,4 @@ function signf(a,b){
   
     return sign
 }
-console.log(divide(123,-22))
+console.log(divide(78,34))
