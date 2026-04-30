@@ -50,5 +50,5 @@ function join(arr,joiner){
 //  console.log(split('rrrr', 'rr')) 
 //  console.log(('rrrr').split('rr'))
 // console.log(split("abc", ""))
-console.log(split('Riad', ''))
-console.log(('Riad').split(''))
+// console.log(split('Riad', ''))
+// console.log(('Riad').split(''))
