@@ -8,18 +8,19 @@ function split(s,sep){
                     sp+=s[k]
                 }
             }
-   
         if(sp===sep){
+
             arr=[...arr,res]
             res=""
             sp=""
             i+=sep.length
         } 
-        res+=s[i]
+        if(s[i]!==undefined){
+            res+=s[i]
+        }
     } 
-        arr=[...arr,res]
+    arr=[...arr,res]
     
-
     return arr
 }
 
