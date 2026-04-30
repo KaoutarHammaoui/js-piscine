@@ -2,16 +2,21 @@ function split(s,sep){
     let arr=[];
     let sp=''
     let res=""
-
     for (let i=0;i<s.length;i++){
-        if(s[i]===sep){
+            if(s[i]===sep[0]){
+                for(let k=i;k<i+sep.length;k++){
+                    sp+=s[k]
+                }
+            }
+   
+        if(sp===sep){
             arr=[...arr,res]
             res=""
-            continue
+            sp=""
+            i+=sep.length
         } 
         res+=s[i]
-    }
-     
+    } 
     arr=[...arr,res]
     return arr
 }
@@ -27,5 +32,5 @@ function join(arr,joiner){
     return res
 }
 
-// console.log(split("hey girl how is it going"," "))
-// console.log(join(['hey', 'girl', 'how', 'is', 'it', 'going'],"-"))
+console.log(split('ggg - ddd - b', ' - '))
+console.log(join(['hey', 'girl', 'how', 'is', 'it', 'going'],"----"))
