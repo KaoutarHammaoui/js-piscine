@@ -20,10 +20,7 @@ function split(s,sep){
             res+=s[i]
         }
     } 
-    // if(res!==sep){
         arr=[...arr,res]
-    // }
-    
     return arr
 }
 
@@ -41,4 +38,5 @@ function join(arr,joiner){
 //  console.log(split('ggg - ddd - b', ' - '))
 // console.log(join(['hey', 'girl', 'how', 'is', 'it', 'going'],"----"))
 //  console.log((split('ee,ff,g,' ,  ',')))
-// console.log(split('rrrr', 'rr')) 
+//  console.log(split('rrrr', 'rr')) 
+//  console.log(('rrrr').split('rr'))
