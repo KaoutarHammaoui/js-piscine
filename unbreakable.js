@@ -9,17 +9,20 @@ function split(s,sep){
                 }
             }
         if(sp===sep){
-
             arr=[...arr,res]
             res=""
             sp=""
-            i+=sep.length
+            i+=sep.length-1
+            continue
+            
         } 
         if(s[i]!==undefined){
             res+=s[i]
         }
     } 
-    arr=[...arr,res]
+    // if(res!==sep){
+        arr=[...arr,res]
+    // }
     
     return arr
 }
@@ -35,6 +38,7 @@ function join(arr,joiner){
     return res
 }
 
-// console.log(split('ggg - ddd - b', ' - '))
+//  console.log(split('ggg - ddd - b', ' - '))
 // console.log(join(['hey', 'girl', 'how', 'is', 'it', 'going'],"----"))
-console.log((split('ee,ff,g,' ,  ',')))
+//  console.log((split('ee,ff,g,' ,  ',')))
+// console.log(split('rrrr', 'rr')) 
