@@ -4,7 +4,7 @@ function split(s,sep){
     let res=""
     for (let i=0;i<s.length;i++){
             if(s[i]===sep[0]){
-                for(let k=i;k<i+sep.length;k++){
+                for(let k=i;k<i+sep.length && k<s.length ;k++){
                     sp+=s[k]
                 }
             }
@@ -17,11 +17,8 @@ function split(s,sep){
         } 
         res+=s[i]
     } 
-    if(res!==sep){
         arr=[...arr,res]
-    }else{
-        arr=[...arr,"undefined"]
-    }    
+    
 
     return arr
 }
@@ -39,4 +36,4 @@ function join(arr,joiner){
 
 // console.log(split('ggg - ddd - b', ' - '))
 // console.log(join(['hey', 'girl', 'how', 'is', 'it', 'going'],"----"))
-// console.log((split('ee,ff,g,h', ',')))
+console.log((split('ee,ff,g,' ,  ',')))
