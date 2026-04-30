@@ -4,6 +4,9 @@ function get(src,path){
     // console.log(pth)
     for(let i=0;i<pth.length;i++){
         sr=sr[pth[i]];
+        if (sr===undefined){
+            return undefined
+        }
     }
     // let a=pth.join('.')
     
