@@ -3,6 +3,7 @@ function split(s,sep){
     let sp=''
     let res=""
     for (let i=0;i<s.length;i++){
+        sp=""
             if(s[i]===sep[0]){
                 for(let k=i;k<i+sep.length && k<s.length ;k++){
                     sp+=s[k]
