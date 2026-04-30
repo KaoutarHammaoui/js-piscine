@@ -27,54 +27,37 @@ function floor(a){
 }
 
 function trunc(a){
-    let nu=0;
+    let i=0;
     if(a>0){
-        if(a<100){
-            for(let i=0;i<a;i++){
-              nu=i
-            }
-        }else if(a>=100 && a<=1000){
-            for(let i=0;i<a;i+=100){
-                nu=i
-            }
-        }else if(a>1000 && a<=10000){
-             for(let i=0;i<a;i+=1000){
-                nu=i
-            }
-        }else{
-             for(let i=0;i<a;i+=10000){
-              nu=i
-            }
+        let step=1;
+        while(i+step<=a){
+            i+=step
+            step *=10
         }
-        
-        return nu
+        step/=10
+        while(step>=1){
+            while(i+step<=a){
+                 i+=step
+            }
+        step /=10
+        }
+        return i
 
     }else{
-        if(a<100){
-            for(let i=0;i>a;i--){
-                nu=i
+        let step=1;
+        while(i-step>=a){
+            i-=step
+            step*=10
+        }
+        step/=10
+        while(step>=1){
+            while(i-step>=a){
+                i-=step
             }
-        
-        }else if(a>=100 && a<=1000){
-            for(let i=0;i>a;i-=100){
-                 nu=i
-            }
-        }else if(a>1000 && a<=10000){
-
-            for(let i=0;i>a;i-=1000){
-                nu=i
-            }
-        }else{
-            for(let i=0;i>a;i-=10000){
-                nu=i
-            }
+            step/=10
         }
         
-//
-        // for(let i=0;i>a;i--){
-        //     nu=i
-        // }
-        return nu
+        return i
     }
     
 }
