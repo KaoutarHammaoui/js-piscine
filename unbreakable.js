@@ -9,7 +9,7 @@ function split(s,sep){
                 }
             }
         if(sp===sep){
-            arr=[...arr,res]
+            arr.push(res)
             res=""
             sp=""
             i+=sep.length-1
@@ -20,7 +20,7 @@ function split(s,sep){
             res+=s[i]
         }
     } 
-        arr=[...arr,res]
+        arr.push(res)
     return arr
 }
 
