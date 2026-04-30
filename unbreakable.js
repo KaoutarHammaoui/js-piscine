@@ -1,10 +1,15 @@
 function split(s,sep){
-    if(sep===""){
-        return s
-    }
+   
     let arr=[];
     let sp=''
     let res=""
+     if(sep===""){
+        for(let c=0;c<s.length;c++){
+            arr.push(s[c])
+        }
+        return arr
+    }
+
     for (let i=0;i<s.length;i++){
         sp=""
             if(s[i]===sep[0]){
@@ -45,3 +50,5 @@ function join(arr,joiner){
 //  console.log(split('rrrr', 'rr')) 
 //  console.log(('rrrr').split('rr'))
 // console.log(split("abc", ""))
+console.log(split('Riad', ''))
+console.log(('Riad').split(''))
