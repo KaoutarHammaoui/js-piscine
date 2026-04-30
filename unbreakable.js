@@ -32,5 +32,7 @@ function join(arr,joiner){
     return res
 }
 
-console.log(split('ggg - ddd - b', ' - '))
-console.log(join(['hey', 'girl', 'how', 'is', 'it', 'going'],"----"))
+// console.log(split('ggg - ddd - b', ' - '))
+// console.log(join(['hey', 'girl', 'how', 'is', 'it', 'going'],"----"))
+// console.log((split('ee,ff,g,', ','), ['ee', 'ff', 'g', ''])
+)
