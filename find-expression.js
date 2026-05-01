@@ -1,5 +1,5 @@
 function findExpression(n) {
-    let r=exp(1,n,"")
+    let r=exp(1,n,"1")
     return r
 
 }
@@ -13,7 +13,7 @@ function exp(cn,n,path){
         return path
     }
 
-   return exp(cn+4,n,path+add4) || exp(cn*2,n,path+mul2)
+   return exp(cn+Number(add4),n,path+add4) || exp(cn*Number(mul2[1]),n,path+mul2)
 
 }
 
