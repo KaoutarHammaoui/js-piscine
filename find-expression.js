@@ -17,4 +17,4 @@ function exp(cn,n,path){
 
 }
 
- console.log(findExpression(12))
+//  console.log(findExpression(12))
