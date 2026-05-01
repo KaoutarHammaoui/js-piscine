@@ -13,8 +13,8 @@ function exp(cn,n,path){
         return path
     }
 
-   return exp(cn+Number(add4),n,path+add4) || exp(cn*Number(mul2[1]),n,path+mul2)
+   return exp(cn+Number(add4),n,path+" "+add4) || exp(cn*Number(mul2[1]),n,path+" "+mul2)
 
 }
 
-// console.log(findExpression(8))
+ console.log(findExpression(12))
