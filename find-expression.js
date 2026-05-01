@@ -7,8 +7,8 @@ function exp(cn,n,path){
     if(cn>n){
         return undefined
     }
-      const add4 = '+4'
-    const mul2 = '*2'
+    //   const add4 = '+4'
+    // const mul2 = '*2'
     if(cn===n){
         return path
     }
