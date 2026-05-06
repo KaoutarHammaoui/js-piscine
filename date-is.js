@@ -1,5 +1,5 @@
 function toDate(d){
-   return d instanceof Date || typeof d==='number'? d: 'imvalid date' 
+   return d instanceof Date || typeof d==='number'? d: 'invalid date' 
     // return new Date(d);
 }
 function isValid(date){
