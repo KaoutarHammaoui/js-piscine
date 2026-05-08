@@ -20,10 +20,10 @@ let i=0
 let add=true
 export function pimp(){
 const btn=document.querySelector('.button')
- if(add && i<styles.length){
+ if(add && i<=styles.length){
    btn.classList.add(styles[i])
    i++
-   if(i===styles.length){
+   if(i===styles.length+1){
     add=false
    }
  }else{
