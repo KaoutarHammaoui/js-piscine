@@ -25,6 +25,7 @@ const btn=document.querySelector('.button')
    i++
    if(i===styles.length){
     add=false
+    btn.classList.toggle('unpimp',true)
   }
 }else{
   i--
@@ -33,7 +34,6 @@ const btn=document.querySelector('.button')
     btn.classList.toggle('unpimp',false)
     add=true
   }else{
-    btn.classList.toggle('unpimp',true)
   }
  }
 }
