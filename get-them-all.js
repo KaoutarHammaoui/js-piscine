@@ -54,7 +54,7 @@ export function getArchitects() {
 }
 
 export function getClassical() {
-  const classical = Array.from(document.getElementsByClassName('a.classical'))
+  const classical = Array.from(document.getElementsByClassName('classical'))
   const nonArchitect = Array.from(document.querySelectorAll('a:not(.classical)'));
   return [classical,nonArchitect]
 }
