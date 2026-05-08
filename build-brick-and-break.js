@@ -16,15 +16,11 @@ export function build(n){
 }
 
 export function repair(...ids){
-    for(id of ids){
+    for(const id of ids){
         const el=document.getElementById(id)
-    }
-    if(!el) continue
-    const midOrNot=id.dataset.foundation==='true'
-    if (midOrNot){
-        id.setAttribute('data-repaired','in progress')
-    }else{
-         id.setAttribute('data-repaired', 'true') 
+        if(!el) continue
+        const midOrNot=id.dataset.foundation==='true'
+        el.setAttribute('data-repaired', isFoundation ? 'in progress' : 'true')
     }
 }
 
@@ -34,7 +30,5 @@ export function destroy(){
     const lastBrick=elems[elem]
     if(lastBrick){
         lastBrick.remove()
-    }else{
-        return 
     }
 }
