@@ -15,14 +15,16 @@ export function build(n){
     },100)
 }
 
-export function repair(n){
-    const id=document.getElementById(n)
-    if(!id) return
+export function repair(...ids){
+    for(id of ids){
+        const el=document.getElementById(id)
+    }
+    if(!el) continue
     const midOrNot=id.dataset.foundation==='true'
     if (midOrNot){
         id.setAttribute('data-repaired','in progress')
     }else{
-         id.setAttribute('data-repaired', 'repaired') 
+         id.setAttribute('data-repaired', 'true') 
     }
 }
 
