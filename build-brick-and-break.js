@@ -19,8 +19,8 @@ export function repair(...ids){
     for(const id of ids){
         const el=document.getElementById(id)
         if(!el) continue
-        const midOrNot=id.dataset.foundation==='true'
-        el.setAttribute('data-repaired', isFoundation ? 'in progress' : 'true')
+        const midOrNot=el.dataset.foundation==='true'
+        el.setAttribute('data-repaired', midOrNot ? 'in progress' : 'true')
     }
 }
 
