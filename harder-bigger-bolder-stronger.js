@@ -6,6 +6,6 @@ export function generateLetters(){
         document.body.append(dv)
         dv.textContent=rn;
         dv.style.fontSize=`${i+11}px`
-        dv.style.fontWeight= i<40? `300` : i>=40 && i<80 ? `400` : `800`
+        dv.style.fontWeight= i<40? `300` : i>=40 && i<80 ? `400` : `600`
     }
 }
