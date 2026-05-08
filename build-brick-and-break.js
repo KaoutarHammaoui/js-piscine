@@ -22,7 +22,7 @@ export function repair(n){
     if (midOrNot){
         id.setAttribute('data-repaired','in progress')
     }else{
-        id.setAttribute('data-repaired',"true")
+         id.setAttribute('data-repaired', 'repaired') 
     }
 }
 
